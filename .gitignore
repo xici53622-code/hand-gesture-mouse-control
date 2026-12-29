@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# datasets & checkpoints trained locally
+data/
+*.pth
+!weights/litehrnet_best_model.pth
+*.mp4
+*.avi
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
